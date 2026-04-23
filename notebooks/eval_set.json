@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What should be done before submitting refactoring CLs to ensure the tested behavior remains unchanged?",
+    "ground_truth": "submitting test CLs before submitting refactoring CLs can validate that the tested behavior is unchanged before and after the refactoring."
+  },
+  {
+    "question": "What happens after a developer pushes production code into the main branch of the service's source code repository at Amazon?",
+    "ground_truth": "The release of the code change to a production service is fully automated by the pipeline, which means that the last time a developer touches or reviews a piece of code is when it is merged into the source code repository."
+  },
+  {
+    "question": "What should be included in the body of a generated CL description according to the text?",
+    "ground_truth": "The CL description body should include informative details that help reviewers and future code searchers understand each CL's effect."
+  },
+  {
+    "question": "What should a reviewer do if they are too busy to perform a full review on a CL immediately?",
+    "ground_truth": "If you are too busy to do a full review on a CL when it comes in, you can still send a quick response that lets the developer know when you will get to it, suggest other reviewers who might be able to respond more quickly, or provide some initial broad comments."
+  },
+  {
+    "question": "What are the two types of blockers mentioned in the text?",
+    "ground_truth": "Alarm and time window blockers"
+  },
+  {
+    "question": "What is the primary goal of code review according to the text?",
+    "ground_truth": "The primary goal of code review is to get the best CL possible."
+  },
+  {
+    "question": "How many times must each scenario be tested in the distributed systems version compared to the single-machine version of Pac-Man?",
+    "ground_truth": "In the distributed systems version, they have to test each of those scenarios 20 times."
+  },
+  {
+    "question": "What mechanism does the pipeline use to prevent automatic deployments to production when there is a higher risk of negative impact?",
+    "ground_truth": "The pipeline uses a set of \u201cblockers\u201d that evaluate deployment risk."
+  },
+  {
+    "question": "What are some examples of offline distributed systems mentioned in the text?",
+    "ground_truth": "batch processing systems, big data analysis clusters, movie scene rendering farms, protein folding clusters"
+  },
+  {
+    "question": "What are some reasons why a server might decide that a message is invalid during the VALIDATE REQUEST process?",
+    "ground_truth": "The cause can be almost anything. For example, corrupted packets, incompatible software versions, or bugs on either client or server."
+  }
+]

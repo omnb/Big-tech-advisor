@@ -1,0 +1,15 @@
+# Environments
+.env
+.venv/
+.python-version
+
+# Databases
+chroma_db/
+
+# Python Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS Files
+.DS_Store
